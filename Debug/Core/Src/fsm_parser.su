@@ -1,0 +1,2 @@
+fsm_parser.c:29:13:parse_char	16	static
+fsm_parser.c:64:6:command_parser_fsm	8	static
